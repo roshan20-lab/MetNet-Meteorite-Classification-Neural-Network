@@ -11,11 +11,17 @@ The model predicts meteorite groups, assisting in the categorization of unknown 
 To run this project, ensure you have the following:
 
 -Python version: 3.11.5
+
 -Pytorch version: 2.4.1+cu124
+
 -scikit-learn version: 1.3.0
+
 -Pandas version: 2.0.3
+
 -NumPy version: 1.24.3
+
 -Matplotlib version: 3.7.2
+
 -Seaborn version: 0.12.2
 
 
