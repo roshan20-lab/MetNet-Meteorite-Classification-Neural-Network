@@ -44,3 +44,5 @@ Nath, R., Mali, S., Denesh, K., Panwar, N., Verma, A. J., Kumar, A., Mahajan, R.
 M. E., Ehgamberdiev, S. A., Kapadia, T., and Srivastava, N. (2025). Classifying meteorites with MetNet: A deep
 learning approach using reflectance spectroscopy. Meteoritics & Planetary Science, 60(5), 1063–1072. Wiley.
 https://doi.org/10.1111/maps.14342.
+
+It's is reccomended to create a virtual environment to run the code to avoid conflict with your base versions of python packages.
