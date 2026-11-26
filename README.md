@@ -1,4 +1,4 @@
-# MetNet
+# MetNet - Meteorite Classification Neural Network
 
 ## Overview
 This project involves developing and training a **Feedforward Neural Network (FNN)** to classify meteorite samples based on their spectral data. 
